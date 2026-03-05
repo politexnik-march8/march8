@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Մարտի 8 Հրավեր</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", sans-serif;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background: linear-gradient(135deg, #ffe6f0, #ffd6eb, #ffc2e0);
+    overflow: hidden;
+}
+
+/* Կենտրոնական բլոկ */
+.container {
+    background: rgba(255, 255, 255, 0.9);
+    padding: 40px 25px;
+    border-radius: 20px;
+    max-width: 600px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+    position: relative;
+    z-index: 2;
+}
+
+h1 {
+    color: #c2185b;
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 18px;
+    line-height: 1.7;
+    color: #444;
+}
+
+.details {
+    margin-top: 20px;
+    font-size: 17px;
+    color: #b03060;
+    font-weight: 600;
+}
+
+.footer {
+    margin-top: 20px;
+    font-style: italic;
+    color: #b03060;
+}
+
+/* Թիթեռներ */
+.butterfly {
+    position: absolute;
+    font-size: 24px;
+    animation: float 15s linear infinite;
+    opacity: 0.7;
+}
+
+@keyframes float {
+    0% { transform: translateY(100vh) translateX(0) rotate(0deg);}
+    50% { transform: translateY(50vh) translateX(50px) rotate(20deg);}
+    100% { transform: translateY(-10vh) translateX(-50px) rotate(-20deg);}
+}
+
+.b1 { left: 10%; animation-duration: 18s; }
+.b2 { left: 30%; animation-duration: 22s; }
+.b3 { left: 60%; animation-duration: 16s; }
+.b4 { left: 80%; animation-duration: 20s; }
+
+/* Փայլող աստղիկներ */
+.star {
+    position: absolute;
+    color: #fff;
+    font-size: 12px;
+    opacity: 0.8;
+    animation: twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle {
+    0% {opacity: 0.3; transform: scale(0.5);}
+    50% {opacity: 1; transform: scale(1);}
+    100% {opacity: 0.3; transform: scale(0.5);}
+}
+
+/* Ծաղկաթերթիկներ */
+.petal {
+    position: absolute;
+    font-size: 18px;
+    animation: fall linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes fall {
+    0% {transform: translateY(-10%) rotate(0deg);}
+    100% {transform: translateY(110vh) rotate(360deg);}
+}
+
+/* Ծաղկաթերթիկների տարբեր դիրքեր ու արագություններ */
+.p1 { left: 5%; animation-duration: 12s; animation-delay: 0s; }
+.p2 { left: 25%; animation-duration: 15s; animation-delay: 2s; }
+.p3 { left: 50%; animation-duration: 18s; animation-delay: 1s; }
+.p4 { left: 70%; animation-duration: 14s; animation-delay: 3s; }
+.p5 { left: 90%; animation-duration: 16s; animation-delay: 0.5s; }
+
+</style>
+</head>
+<body>
+
+<!-- Թիթեռներ -->
+<div class="butterfly b1">🦋</div>
+<div class="butterfly b2">🦋</div>
+<div class="butterfly b3">🦋</div>
+<div class="butterfly b4">🦋</div>
+
+<!-- Փայլող աստղիկներ -->
+<div class="star" style="top:10%; left:15%;">✨</div>
+<div class="star" style="top:20%; left:70%;">✨</div>
+<div class="star" style="top:35%; left:40%;">✨</div>
+<div class="star" style="top:60%; left:80%;">✨</div>
+<div class="star" style="top:50%; left:25%;">✨</div>
+
+<!-- Ծաղկաթերթիկներ -->
+<div class="petal p1">🌸</div>
+<div class="petal p2">🌸</div>
+<div class="petal p3">🌸</div>
+<div class="petal p4">🌸</div>
+<div class="petal p5">🌸</div>
+
+<div class="container">
+
+<h1>🌸 Սիրելի՜ ուսուցիչներ 🌸</h1>
+
+<p>
+Գարնան այս գեղեցիկ տոնի առթիվ ցանկանում ենք Ձեզ պարգևել մի փոքրիկ ժպիտ և հաճելի ակնթարթներ։ 
+Խնդրում ենք ընդունել մեր հրավերը և ներկա գտնվել մեր պատրաստած տոնական միջոցառմանը։
+</p>
+
+<div class="details">
+📅 09.03.2026 <br>
+🕒 14:10 <br>
+📍 3203 սենյակ
+</div>
+
+<p class="footer">
+Մենք սպասում ենք Ձեզ սիրով և անհամբերությամբ։
+</p>
+
+</div>
+
+</body>
+</html>
